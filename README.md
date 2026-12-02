@@ -1,6 +1,6 @@
-# Adaptive Geospatial System for Autonomous Mining Monitoring
+# Mining Monitor
 
-### Team Rogue | AURORA 2.0 – First-Place Solution
+### Adaptive Geospatial System for Autonomous Mining Monitoring
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![Platform](https://img.shields.io/badge/Platform-Google%20Earth%20Engine-green)
@@ -27,7 +27,7 @@ This system leverages **multi-sensor satellite fusion (Sentinel-2 & Sentinel-1)*
 ## Repository Structure
 
 ```bash
-team-rogue-aurora/
+Mining-Monitor/
 │
 ├── pipeline.py              # Backend: Main Geospatial Analytics Engine
 ├── app.py                   # Backend API (Serves processed outputs)
@@ -90,7 +90,7 @@ If you do not have a service account key, modify `pipeline.py` to use the intera
 Rename your downloaded key file to `key.json` and place it in the root directory of this project:
 
 ```bash   
-Team-Rogue-Aurora-Mining-Monitor/
+Mining-Monitor/
 ├── key.json  ← Place here
 ├── pipeline.py
 └── ...
@@ -118,8 +118,8 @@ Follow these steps to clone and run the system locally. The architecture require
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Sameer513-code/Team-Rogue-Aurora-Mining-Monitor.git
-cd Team-Rogue-Aurora-Mining-Monitor
+git clone https://github.com/Sameer513-code/Mining-Monitor.git
+cd Mining-Monitor
 ```
 
 #### 2. Create Virtual Environment (Recommended)
@@ -311,14 +311,14 @@ pip install -r requirements.txt
 
 ## License
 
-This project is developed for **academic research purposes** as part of AURORA 2.0. For commercial use, please contact the authors.
+This project is developed for **academic research purposes**. For commercial use, please contact the authors.
 
 ---
 
 ## Support
 
 For issues or questions:
-- **GitHub Issues:** [Open an issue](https://github.com/Sameer513-code/Team-Rogue-Aurora-Mining-Monitor/issues)
+- **GitHub Issues:** [Open an issue](https://github.com/Sameer513-code/Mining-Monitor/issues)
 - **Email:** cs24bt023@iitdh.ac.in
 
 ---
