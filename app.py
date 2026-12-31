@@ -71,6 +71,7 @@ def get_progress():
 @app.get("/results")
 def get_results():
     return ANALYSIS_RESULT
-
+    
+app.mount("/", StaticFiles(directory="frontend", html=True), name="frontend")
 if __name__ == "__main__":
     uvicorn.run(app, host="127.0.0.1", port=8000)
