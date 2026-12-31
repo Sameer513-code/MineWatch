@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "";
 const MINE_IMAGE_BASE = `${API_URL}/static/`; 
 let currentPredictions = { legal: 0, nogo: 0 };
 let map;
