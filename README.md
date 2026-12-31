@@ -10,6 +10,9 @@ An end-to-end Geospatial Decision Support System (DSS) for automated monitoring 
 
 This system leverages **multi-sensor satellite fusion (Sentinel-2 & Sentinel-1)** and **adaptive statistical thresholding** to convert raw earth observation data into auditable excavation metrics, violation logs, and interactive visual analytics.
 
+#### 🛰️ [**See MineWatch live→**](https://minewatch-htdc.onrender.com/)
+<sub>Free hosting, so the first load can take about a minute to wake up.</sub>
+
 #### Mining activity and compliance monitoring dashboard preview:
 ![Dashboard Preview](dashbaord_preview.png)
 ---
